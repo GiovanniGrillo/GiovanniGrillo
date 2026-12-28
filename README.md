@@ -59,7 +59,7 @@
       <img src="https://img.shields.io/github/stars/simbasjungles/free-my-tv?style=flat&logo=github&label=stars&color=555" alt="Stars" align="top">
       <a href="https://github.com/simbasjungles/free-my-tv/pulls?q=is%3Apr+author%3AGiovanniGrillo+is%3Amerged"><img src="https://img.shields.io/github/issues-search/simbasjungles/free-my-tv?query=is%3Apr%20author%3AGiovanniGrillo%20is%3Amerged&label=merged%20PRs&logo=github&color=8957e5" alt="Merged pull requests" align="top"></a><br>
       An ad-free home screen for Google TV, LG and Samsung TVs.<br><br>
-      I built the whole <b>My Photos</b> feature (your photos on the TV, sent from a computer or a phone through a QR code), the <b>Fire TV</b> HDMI inputs and Home button, and the <b>Traditional Chinese</b> translation.<br><br>
+      I built the whole <b>My Photos</b> feature (your photos on the TV, sent from a computer or a phone through a QR code), the <b>Fire TV</b> HDMI inputs and Home button
       <sub>Java · JavaScript · Android TV · Fire TV</sub>
     </td>
   </tr>
